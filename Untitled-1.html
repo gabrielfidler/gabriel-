@@ -1,0 +1,52 @@
+
+### 2. Adicionar uma imagem/screenshot
+- Jogue um pouco, tire print da tela (com pontos > 0 e alguns bots aparecendo).
+- Salve como `screenshot.png` (ou .jpg) na raiz do repositório.
+- Faça commit + push.
+
+### 3. Melhorar a página principal (index.html)
+Troque o conteúdo atual por algo mais apresentável. Exemplo mínimo:
+
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jogo de Tiro 3D - Bots</title>
+  <style>
+    body { margin:0; overflow:hidden; font-family: Arial, sans-serif; background:#000; color:#0f0; }
+    #ui {
+      position: absolute;
+      top: 10px; left: 10px;
+      background: rgba(0,0,0,0.5);
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-size: 1.2em;
+    }
+    #instructions {
+      position: absolute;
+      bottom: 20px; left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,0.6);
+      padding: 10px 20px;
+      border-radius: 10px;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="ui">Pontos: 0 | Bots vivos: 0</div>
+  <div id="instructions">
+    WASD / Setas = mover • Mouse = mirar • Clique = atirar
+  </div>
+
+  <!-- Seu canvas/script do Three.js aqui -->
+  <script type="module">
+    // seu código atual do jogo vai aqui
+    // ...
+  </script>
+
+</body>
+</html>
